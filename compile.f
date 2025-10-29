@@ -1,0 +1,15 @@
++incdir+../tb
+../tb/interface.sv
+../tb/transaction.sv
+../tb/seq_item.sv
+../tb/sequencer.sv
+../tb/driver.sv
+../tb/monitor.sv
+../tb/scoreboard.sv
+../tb/agent.sv
+../tb/env.sv
+../tb/base_seq.sv
+../tb/base_test.sv
+../tb/top.sv
++incdir+../rtl
+../rtl/fulladder.sv
